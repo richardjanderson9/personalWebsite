@@ -29,7 +29,7 @@ RUN npm run build
 # Stage 2: Production Stage
 # ==========================================
 # Uses a secure, vulnerability-free Nginx unprivileged Alpine slim image
-FROM nginxinc/nginx-unprivileged:1.27.0-alpine3.19-slim
+FROM nginxinc/nginx-unprivileged:1.31.6-alpine3.24-slim
 
 # Copy the compiled static assets from the build stage into Nginx's public web directory
 COPY --from=build /app/build /usr/share/nginx/html
